@@ -13,3 +13,9 @@ built using the MERN stack.
 - Manage job applications
 - Track application status
 - Search and filter applications
+
+
+
+akg06383_db_user
+sCKglnzwEQzt5u69
+mongodb+srv://akg06383_db_user:sCKglnzwEQzt5u69@cluster0.m4ygvpc.mongodb.net/
